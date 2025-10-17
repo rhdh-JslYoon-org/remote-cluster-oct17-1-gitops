@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/redhat-ai-dev/ai-template-bootstrap-app:latest # use pre-built to bootstrap
+        - image: quay.io/rh-ee-lyoon-dh/remote-cluster-oct17-1:25ed43c29c6a5b5ad8b3da6bf98fb75b033fe969@sha256:7749f5503b65e6201cbf568d3aa66e3d99cb6dabdce7e55ffcb4a28b906a1470 # use pre-built to bootstrap
           name: app-inference
